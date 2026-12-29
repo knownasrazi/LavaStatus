@@ -3,7 +3,7 @@
         "identifier": "nazha-main",
         "host": "lavalink.nazha.bond",
         "port": 443,
-        "password": "https://discord.gg/rHk2CTJpcM",
+        "password": "nazhamusic-freelava",
         "secure": true,
         "restVersion": "v4"
     }
